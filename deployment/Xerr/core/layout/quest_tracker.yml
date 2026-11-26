@@ -1,0 +1,110 @@
+# 主线上半区、支线下半区；复用原底板，横线分别位于全局Y=70/140。
+'defaults':
+  'font': 'quest_sidebar'
+'quest_tracker':
+  'panel':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -158
+    'y': -32
+    'image':
+      'id': 'tracker'
+      'namespace': 'quest'
+      'basename': 'star'
+  'category':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -42
+    'layer': 20
+    'value': '{{ get category }}'
+  'chapter':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -56
+    'layer': 20
+    'value': '{{ get chapter }}'
+  'task':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -78
+    'layer': 20
+    'value': '{{ get task }}'
+  'objective-1':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -92
+    'layer': 20
+    'value': '{{ get objective-1 }}'
+  'objective-2':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -104
+    'layer': 20
+    'value': '{{ get objective-2 }}'
+  'objective-3':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -116
+    'layer': 20
+    'value': '{{ get objective-3 }}'
+  'progress-text':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -128
+    'layer': 20
+    'value': '{{ get progress-text }}'
+  'side-category':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -150
+    'layer': 20
+    'value': '{{ get side-category }}'
+  'side-task':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -164
+    'layer': 20
+    'value': '{{ get side-task }}'
+  'side-objective-1':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -180
+    'layer': 20
+    'value': '{{ get side-objective-1 }}'
+  'side-objective-2':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -192
+    'layer': 20
+    'value': '{{ get side-objective-2 }}'
+  'side-progress-text':
+    'anchor':
+      'x': 100
+      'y': 0
+    'x': -148
+    'y': -210
+    'layer': 20
+    'value': '{{ get side-progress-text }}'

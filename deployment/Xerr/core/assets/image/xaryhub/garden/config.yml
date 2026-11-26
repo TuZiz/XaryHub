@@ -1,0 +1,6 @@
+schema-version: 1
+# 菜园引导专属底板，源图 156 × 194。
+img:
+  panel:
+    path: 'panel'
+    height: 194

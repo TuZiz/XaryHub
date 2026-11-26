@@ -1,0 +1,20 @@
+schema-version: 1
+# 完整复刻旧 Quest 任务侧栏。内容、章节、进度由 Quest 只读投影提供。
+enabled: true
+hud:
+  x: -158
+# 以下为 Xerr 原生 Components 模板；{value} 是已投影的任务内容。
+text:
+  chapter: '[{value}](color=#A5B8CF)'
+  task: '[{value}](color=#FFE09B)'
+  objective: '[目标：](color=#91A5BB)[{value}](color=#D2E7F2)'
+  scope: '[{value}](color=#91A5BB)'
+  help: '[{value}](color=#A9C2D8)'
+  heading: '[{value}](color=#FFE09B)'
+  name: '[{value}](color=#FFF4D8)'
+  detail: '[{value}](color=#BCD0E1)'
+  progress-text: '[进度：](color=#91A5BB)[{value}](color=#65E6FF)'
+  category: '[{value}](color=#89F7FE)'
+  objective-continuation: '[{value}](color=#D2E7F2)'
+  hint: '[{value}](color=#65E6FF)'
+  side-category: '[{value}](color=#FFE09B)'

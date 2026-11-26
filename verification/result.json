@@ -1,0 +1,12 @@
+{
+  "checks": 22,
+  "configuration_and_layout": "passed",
+  "optional_farm_quest_jars_removed_from_test_classpath": true,
+  "packaging": "passed",
+  "resource_cleanup_after_deployment": "passed",
+  "jar_hashes": "passed",
+  "hub_configs_installed": false,
+  "runtime_started": false,
+  "restart_performed": false,
+  "notes": "Xerr original JAR unchanged. Only three inactive infrastructure settings and empty core directories remain. No PNG/TTF/layout/HUD definitions deployed. No game or production restart."
+}

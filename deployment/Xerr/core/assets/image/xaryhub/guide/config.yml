@@ -1,0 +1,6 @@
+schema-version: 1
+# 左上角任务指引的半透明底板，宽 172、高 49 个 GUI 像素。
+img:
+  panel:
+    path: 'panel'
+    height: 49

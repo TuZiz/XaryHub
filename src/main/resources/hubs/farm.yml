@@ -1,0 +1,78 @@
+schema-version: 1
+# 菜地世界由 NextDoorFarm 识别，进入后常开。
+# <host-line>、<beds-line>、<heading> 和 <action> 使用本文件末尾的 text 文案。
+# 可直接写 MiniMessage，也可在行中使用 <host>、<beds>、<planted>、<ready>、<time>。
+title: '<gradient:#A8E063:#FFE27A>菜园引导</gradient>'
+garden-lines:
+  - '<host-line>'
+  - '<beds-line>'
+  - ''
+  - '<heading>'
+  - '<action>'
+# 未领地、公共道路与加载中显示以下行。
+area-lines:
+  - ''
+  - '<heading>'
+  - '<action>'
+
+# 不同状态的行动提示，支持 MiniMessage RGB。
+text:
+  host: '<#8FA8BE>▪ 菜园：<#E4F2FA><host>'
+  beds: '<#8FA8BE>▪ 耕地：<#7AE7FF><planted> <#6C8296>/ <#B8D8E8><beds> 格'
+  heading: '<#FFD57E>• 当前指引'
+  harvest: '<#6C8296>  › <#F2F5E6>右键采收成熟作物 <#FFD57E>(<ready> 株)'
+  pick: '<#6C8296>  › <#F2F5E6>可采摘 <#FFD57E><ready> 株 <#F2F5E6>成熟作物'
+  water: '<#6C8296>  › <#F2F5E6>蹲下右键作物，帮邻居浇水'
+  visit: '<#6C8296>  › <#F2F5E6>逛逛邻居的菜园'
+  expand: '<#6C8296>  › <#F2F5E6>输入 <#FFD57E>/farm expand <#F2F5E6>开第 2 格'
+  sow: '<#6C8296>  › <#F2F5E6>手持种子，右键空耕地播种'
+  grow: '<#6C8296>  › <#F2F5E6>下次成熟 <#FFD57E><time>'
+  claim: '<#6C8296>  › <#F2F5E6>输入 <#FFD57E>/farm <#F2F5E6>领取菜园'
+  path: '<#6C8296>  › <#F2F5E6>沿小路进园，或 <#FFD57E>/farm <#F2F5E6>回家'
+  loading: '<#6C8296>  › <#B5C4B1>菜园准备中，请稍候...'
+
+overview:
+  maturity: '<#FFE19A><time>'
+  home: '<#B8E986>• 我的菜园'
+  visitor: '<#B8E986><host> 的菜园'
+  planted: '<#B7C6AD>已种'
+  beds: '<#E9EBD8><used> / <max> 格'
+  ripe: '<#B7C6AD>待收 <#FFE19A><n> 株'
+  growing: '<#B7C6AD>生长中 <#E9EBD8><n>株'
+  soon: '<#A9BE9E>▪ 即将成熟'
+  harvest: '<#FFD57E>• 可收获'
+  plants: '<#FFD57E><n> 株'
+  none: '<#85997D>暂无成熟作物'
+  more: '<#A9BE9E>另有 <#F0F3E4><n> <#A9BE9E>种'
+  available: '<#A9BE9E>本次可摘'
+  pickable: '<#A9BE9E>可摘作物'
+  portions: '<#FFD57E><n> 份'
+  quota: '<#FFD57E>访客额度'
+  garden: '<#A9BE9E>本园已摘'
+  today: '<#A9BE9E>今日已摘'
+  used: '<#F0F3E4><used> <#7D9175>/ <#C5D4BE><max> 份'
+  reset: '<#A9BE9E>刷新'
+  midnight: '<#F0F3E4>次日 00:00'
+  refill: '<#A9BE9E>恢复 <#FFD57E><time>'
+  order:
+    sow: '<#A9BE9E>▪ 播种 <#F0F3E4><crop>'
+    harvest: '<#A9BE9E>▪ 采收 <#F0F3E4><crop>'
+    claim: '<#FFD57E>• 订单可领奖'
+    pending: '<#A9BE9E>▪ 订单待结算'
+    progress: '<#FFD57E><have> <#7D9175>/ <#F0F3E4><need>'
+
+type: 'farm'
+enabled: true
+priority: 100
+tools:
+  enabled: true
+tutorial:
+  enabled: true
+  x: 8
+  y: -9
+  font: 'quest_sidebar'
+  # 开垦完新手菜地后继续显示，玩家可在菜园设置关闭。
+  completed:
+    title: '<#CAE49A>菜园指引已完成'
+    action: '<#E9DFC5>可在菜园订单查看今日委托'
+    benefit: ''

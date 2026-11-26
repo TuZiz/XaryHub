@@ -1,0 +1,6 @@
+schema-version: 1
+# Quest 任务栏原版底板，渲染高度为 194 GUI 像素。
+img:
+  tracker:
+    path: 'tracker'
+    height: 194

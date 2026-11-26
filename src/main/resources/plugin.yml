@@ -1,0 +1,15 @@
+name: XaryHub
+main: ym.xaryhub.XaryHub
+version: '1.5.5'
+api-version: '26.2'
+folia-supported: true
+depend:
+  - Xerr
+softdepend:
+  - NextDoorFarm
+  - Quest
+  - PlaceholderAPI
+permissions:
+  xaryhub.use:
+    description: '显示场景侧栏'
+    default: true

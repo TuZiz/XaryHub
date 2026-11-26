@@ -1,0 +1,5 @@
+schema-version: 2
+# 不自动释放此文件。需要时参照 examples/config.yml 手工创建。
+enabled: true
+# 默认刷新间隔（tick），范围 1～1200；各 Hub 可以覆盖。
+refresh-ticks: 20

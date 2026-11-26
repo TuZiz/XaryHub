@@ -1,0 +1,11 @@
+schema-version: 1
+img:
+  water:
+    path: 'water'
+    height: 12
+  fast:
+    path: 'fast'
+    height: 12
+  rich:
+    path: 'rich'
+    height: 12

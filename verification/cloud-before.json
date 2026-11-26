@@ -1,0 +1,25 @@
+{
+  "state": {
+    "Xerr": {
+      "exists": true,
+      "files": [
+        {
+          "sha256": "d0d85953b08ccca5c810822e5f0fedd5bfe68676e198e3e58cd9b6c5fd86f588",
+          "path": "config.yml"
+        },
+        {
+          "sha256": "f7f8b338d6244a716f500dd039a732f2493068ccdc1c8515faee9c41a31c8298",
+          "path": "core/display/external-bossbars.yml"
+        },
+        {
+          "sha256": "ee753c671af08518b762cc079082b8f2fabc9d03bd7f3cb3a6a5cb3e211bcb05",
+          "path": "core/display/stack/settings.yml"
+        }
+      ]
+    },
+    "XaryHub": {
+      "exists": false,
+      "files": []
+    }
+  }
+}

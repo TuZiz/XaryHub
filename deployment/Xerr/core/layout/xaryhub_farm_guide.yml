@@ -1,0 +1,38 @@
+# 登记菜园任务栏的默认字形位置。实际内容由 XaryHub 提交。
+defaults:
+  font: 'quest_sidebar'
+xaryhub_farm_guide_assets:
+  panel:
+    anchor:
+      x: 0
+      y: 0
+    x: 8
+    y: -9
+    image:
+      namespace: 'xaryhub'
+      basename: 'guide'
+      id: 'panel'
+  goal-title:
+    anchor:
+      x: 0
+      y: 0
+    x: 16
+    y: -16
+    layer: 20
+    value: '{{ get goal-title }}'
+  goal-action:
+    anchor:
+      x: 0
+      y: 0
+    x: 16
+    y: -28
+    layer: 20
+    value: '{{ get goal-action }}'
+  goal-benefit:
+    anchor:
+      x: 0
+      y: 0
+    x: 16
+    y: -40
+    layer: 20
+    value: '{{ get goal-benefit }}'

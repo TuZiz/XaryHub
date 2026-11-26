@@ -1,0 +1,36 @@
+schema-version: 2
+# 示例默认关闭，不会自动安装或启用。
+enabled: false
+# layout 为普通图文，farm 为可选菜园数据源，quest 为可选任务数据源。
+type: 'layout'
+# 数值越大越优先；同一玩家同一时刻显示一个符合条件且有内容的 Hub。
+priority: 0
+refresh-ticks: 20
+# 空字符串表示只需 xaryhub.use。额外权限由管理员按需要设置。
+permission: ''
+# 省略 worlds 表示全部世界。excluded-worlds 可按相同的块式列表填写。
+worlds:
+  - 'world' # 主世界
+require-resource-pack: true
+hide-when-dead: true
+hide-in-inventory: true
+hud:
+  anchor-x: 100
+  anchor-y: 0
+  x: -150
+  y: 0
+  # 必须事先在 Xerr 中提供对应字体；不会自动安装字体或贴图。
+  font: 'pixel'
+elements:
+  title: # 标题
+    enabled: true
+    x: 0
+    y: -40
+    layer: 20
+    # 支持 MiniMessage、<player>、<world>，安装 PlaceholderAPI 后支持它的占位符。
+    text: '<#E8D69E>你好，<player>'
+  subtitle: # 说明
+    x: 0
+    y: -56
+    layer: 20
+    text: '<#B6C5D6>当前世界：<#DCE8F1><world>'

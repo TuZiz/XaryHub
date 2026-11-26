@@ -1,0 +1,125 @@
+{
+  "id": "xaryhub-empty-c802e873f1d749baa4bf14f690fc2d22",
+  "local_backup": "C:\\Users\\32633\\Desktop\\foila\\.codex-backups\\xaryhub-empty-c802e873f1d749baa4bf14f690fc2d22",
+  "cloud_backup": "D:\\Foila-server\\.deploy-backups-survival\\xaryhub-empty-c802e873f1d749baa4bf14f690fc2d22",
+  "earlier_cleanup_backups": [
+    {
+      "local": "C:\\Users\\32633\\Desktop\\foila\\.codex-backups\\xaryhub-empty-0496f69c5fb64a518a06b58f3a13c5b5",
+      "cloud": "D:/Foila-server/.deploy-backups-survival/xaryhub-empty-0496f69c5fb64a518a06b58f3a13c5b5"
+    },
+    {
+      "local": "C:\\Users\\32633\\Desktop\\foila\\.codex-backups\\xaryhub-empty-0bd0acdcd1524c35b872fbd8eeb7ba99",
+      "cloud": "D:/Foila-server/.deploy-backups-survival/xaryhub-empty-0bd0acdcd1524c35b872fbd8eeb7ba99"
+    },
+    {
+      "local": "C:\\Users\\32633\\Desktop\\foila\\.codex-backups\\xaryhub-empty-3410e52c279c4d3e856fee41de5158f9",
+      "cloud": "D:/Foila-server/.deploy-backups-survival/xaryhub-empty-3410e52c279c4d3e856fee41de5158f9"
+    },
+    {
+      "local": "C:\\Users\\32633\\Desktop\\foila\\.codex-backups\\xaryhub-empty-c87fa97cd7604e39af834b50091069cd",
+      "cloud": "D:/Foila-server/.deploy-backups-survival/xaryhub-empty-c87fa97cd7604e39af834b50091069cd"
+    }
+  ],
+  "jars": [
+    {
+      "name": "Xerr",
+      "version": "2.3.0",
+      "sha256": "90f4ab1e83ab5db4e68b748bf453123f69754e450964b6c585fc7852cab0a344",
+      "local_target": "C:\\Users\\32633\\Desktop\\foila\\plugins\\Xerr-2.3.0.jar",
+      "cloud": {
+        "status": "installed_for_next_start",
+        "plugin": "Xerr",
+        "version": "2.3.0",
+        "sha256": "90f4ab1e83ab5db4e68b748bf453123f69754e450964b6c585fc7852cab0a344",
+        "target": "D:\\Foila-server\\Foila-生存服\\plugins\\Xerr.jar",
+        "installed_jar": null,
+        "restart_required": true,
+        "runtime_verified": false,
+        "backup": "D:\\Foila-server\\.deploy-backups-survival\\05e85f19ed904947926c4ca682e937d2"
+      }
+    },
+    {
+      "name": "XaryHub",
+      "version": "1.5.0",
+      "sha256": "7167a9d253bfcedeeaa8d32962b171b6e0b8fef7f115426dad29a9a8c846d608",
+      "local_target": "C:\\Users\\32633\\Desktop\\foila\\plugins\\XaryHub.jar",
+      "cloud": {
+        "status": "installed_for_next_start",
+        "plugin": "XaryHub",
+        "version": "1.5.0",
+        "sha256": "7167a9d253bfcedeeaa8d32962b171b6e0b8fef7f115426dad29a9a8c846d608",
+        "target": "D:\\Foila-server\\Foila-生存服\\plugins\\XaryHub.jar",
+        "installed_jar": null,
+        "restart_required": true,
+        "runtime_verified": false,
+        "backup": "D:\\Foila-server\\.deploy-backups-survival\\dac80a4a33054fc9a65748ca419b4cfa"
+      }
+    }
+  ],
+  "local_removed_files": 3,
+  "cloud_removed_files": 3,
+  "remaining_Xerr_files": [
+    {
+      "path": "config.yml",
+      "sha256": "d0d85953b08ccca5c810822e5f0fedd5bfe68676e198e3e58cd9b6c5fd86f588"
+    },
+    {
+      "path": "core/display/external-bossbars.yml",
+      "sha256": "f7f8b338d6244a716f500dd039a732f2493068ccdc1c8515faee9c41a31c8298"
+    },
+    {
+      "path": "core/display/stack/settings.yml",
+      "sha256": "ee753c671af08518b762cc079082b8f2fabc9d03bd7f3cb3a6a5cb3e211bcb05"
+    }
+  ],
+  "empty_guard_directories": [
+    "core",
+    "core/assets",
+    "core/assets/font",
+    "core/assets/font/ttf",
+    "core/assets/hotbar",
+    "core/assets/image",
+    "core/assets/image/xerr_background",
+    "core/assets/image/xerr_ui",
+    "core/assets/image/xerr_ui/background",
+    "core/assets/image/xerr_ui/background/textures",
+    "core/assets/image/xerr_ui/bossbar",
+    "core/assets/image/xerr_ui/bossbar/textures",
+    "core/assets/image/xerr_ui/bossbar/textures/1.21.6",
+    "core/assets/image/xerr_ui/compass",
+    "core/assets/image/xerr_ui/compass/textures",
+    "core/assets/image/xerr_ui/experience",
+    "core/assets/image/xerr_ui/experience/textures",
+    "core/assets/image/xerr_ui/icon",
+    "core/assets/image/xerr_ui/icon/textures",
+    "core/assets/image/xerr_ui/panel",
+    "core/assets/image/xerr_ui/panel/textures",
+    "core/assets/image/xerr_ui/player_status",
+    "core/assets/image/xerr_ui/player_status/textures",
+    "core/assets/image/xerr_ui/traveler",
+    "core/assets/image/xerr_ui/traveler/textures",
+    "core/assets/skin",
+    "core/background",
+    "core/display",
+    "core/display/huds",
+    "core/display/popups",
+    "core/display/screens",
+    "core/display/stack",
+    "core/display/stack/rows",
+    "core/display/stack/rows/default",
+    "core/lang",
+    "core/lang/layout",
+    "core/layout",
+    "core/layout/examples",
+    "core/layout/stack",
+    "core/layout/tab",
+    "core/pack-overrides",
+    "core/template",
+    "core/template/avatar",
+    "core/template/compasses",
+    "core/template/head"
+  ],
+  "hub_configuration_installed": false,
+  "restart_performed": false,
+  "runtime_verified": false
+}

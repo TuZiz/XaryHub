@@ -1,0 +1,14 @@
+# 为菜园底板登记资源包中的图片字形位置。
+defaults:
+  font: 'quest_sidebar'
+xaryhub_garden_assets:
+  panel:
+    anchor:
+      x: 100
+      y: 0
+    x: -158
+    y: -32
+    image:
+      namespace: 'xaryhub'
+      basename: 'garden'
+      id: 'panel'

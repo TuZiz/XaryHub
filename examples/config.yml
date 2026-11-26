@@ -1,0 +1,5 @@
+schema-version: 2
+# 全局关闭时不读取任何 Hub。缺少此文件时，仅扫描管理员手工创建并明确启用的 Hub。
+enabled: true
+# 默认刷新间隔，单位 tick，范围 1～1200；单个 Hub 可以覆盖。
+refresh-ticks: 20
