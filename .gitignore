@@ -1,3 +1,8 @@
 /.idea/
 /target/
 /verification/*.args
+
+/verification/classpath.txt
+/verification/cloud-before.json
+/verification/deployment-report.json
+/verification/layout-bytecode.txt
